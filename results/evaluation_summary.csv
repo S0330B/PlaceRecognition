@@ -1,0 +1,3 @@
+experiment,query_sequence,reference_sequence,total_queries,recall_at_1,recall_at_5,average_retrieval_time_ms
+day_left -> day_right,day_left,day_right,200,85.5,97.5,0.07133599487133324
+night_right -> day_right,night_right,day_right,200,54.0,79.5,0.07618299743626267

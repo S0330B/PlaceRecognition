@@ -1,0 +1,3 @@
+experiment,total_queries,recall_at_1,recall_at_5,average_retrieval_time_ms
+day_left -> day_right,200,85.50%,97.50%,0.0713 ms
+night_right -> day_right,200,54.00%,79.50%,0.0762 ms

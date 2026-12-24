@@ -1,0 +1,22 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
+
+# Dataset
+data/
+*.zip
+
+# Generated feature tensors
+features/
+*.pt
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
